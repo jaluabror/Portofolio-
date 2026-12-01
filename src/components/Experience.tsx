@@ -30,8 +30,9 @@ const experiences: Experience[] = [
     type: "Full-time",
     period: "October 2026 - Now",
     description: [
-      "Deskripsi tanggung jawab utama di posisi ini.",
-      "Pencapaian atau kontribusi penting.",
+      "Lead and coordinate operational staff team to ensure smooth daily operations.",
+      "Manage team performance, task delegation, and workflow efficiency.",
+      "Responsible for team communication and reporting to management.",
     ],
   },
   {
@@ -40,10 +41,10 @@ const experiences: Experience[] = [
     type: "Internship",
     period: "February 2026 - July 2026",
     description: [
-      "Deskripsi tugas atau proyek yang dikerjakan selama internship.",
-      "Teknologi atau tools yang digunakan.",
-      "Hasil atau kontribusi yang diberikan.",
-    ],
+      "Conducted research at the Research Center for Data Science and Information, Knowledge Data and Engineering division.",
+      "Assisted in data processing and analysis tasks supporting ongoing research projects.",
+      "Collaborated with researchers to document and organize research findings.",
+          ],
   },
   {
     role: "Various Part-time Jobs",
