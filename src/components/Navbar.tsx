@@ -55,11 +55,11 @@ useEffect(() => {
           </li>
           <li>
             <a
-              href="/Resume Jalu.pdf" 
+              href="/Jalu_Muhammad_Abror_CV.pdf" 
               target="_blank"
               className="text-sm font-medium px-4 py-2 rounded-lg bg-blue-600 text-white hover:bg-blue-700 transition-colors"
             >
-              Resume
+              CV
             </a>
           </li>
         </ul>
